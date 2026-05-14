@@ -1,0 +1,40 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Panadol"
+    },
+    {
+      "id": 2,
+      "name": "Thyrox"
+    },
+    {
+      "id": 3,
+      "name": "Benadryl"
+    }
+  ],
+  "type": [
+    {
+      "id": 1,
+      "name": "Capsule/Tablet"
+    },
+    {
+      "id": 2,
+      "name": "Bottle"
+    },
+    {
+      "id": 3,
+      "name": "Syrup"
+    },
+    {
+      "id": 4,
+      "name": "Strip"
+    }
+  ],
+  "restrictions": [
+    [{"1": "3"}],
+    [{"2": "1"},{"2": "3"}],
+    [{"3": "1"},{"3": "2"}],
+    [{"4": "2"},{"4": "3"}]
+  ]
+}

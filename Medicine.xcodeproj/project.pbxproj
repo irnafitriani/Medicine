@@ -1,0 +1,405 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2A21203F224A7F570014F37D /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A21203E224A7F570014F37D /* AppDelegate.swift */; };
+		2A212041224A7F570014F37D /* MedicineViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A212040224A7F570014F37D /* MedicineViewController.swift */; };
+		2A212044224A7F570014F37D /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 2A212042224A7F570014F37D /* Main.storyboard */; };
+		2A212046224A7F580014F37D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2A212045224A7F580014F37D /* Assets.xcassets */; };
+		2A212049224A7F580014F37D /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 2A212047224A7F580014F37D /* LaunchScreen.storyboard */; };
+		2A212051224A7FAD0014F37D /* medicine.json in Resources */ = {isa = PBXBuildFile; fileRef = 2A212050224A7FAD0014F37D /* medicine.json */; };
+		2A212054224A7FCC0014F37D /* Medicine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A212053224A7FCC0014F37D /* Medicine.swift */; };
+		2A21205A224A813C0014F37D /* MedicineTypeCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A212058224A813C0014F37D /* MedicineTypeCell.swift */; };
+		2A21205B224A813C0014F37D /* ProductCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A212059224A813C0014F37D /* ProductCell.swift */; };
+		2A21205D224A814F0014F37D /* MedicineViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A21205C224A814F0014F37D /* MedicineViewModel.swift */; };
+		2A212060224A88760014F37D /* Sources.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A21205F224A88760014F37D /* Sources.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		2A21203B224A7F570014F37D /* Medicine.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Medicine.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2A21203E224A7F570014F37D /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		2A212040224A7F570014F37D /* MedicineViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MedicineViewController.swift; sourceTree = "<group>"; };
+		2A212043224A7F570014F37D /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		2A212045224A7F580014F37D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		2A212048224A7F580014F37D /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		2A21204A224A7F580014F37D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		2A212050224A7FAD0014F37D /* medicine.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = medicine.json; sourceTree = "<group>"; };
+		2A212053224A7FCC0014F37D /* Medicine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Medicine.swift; sourceTree = "<group>"; };
+		2A212058224A813C0014F37D /* MedicineTypeCell.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MedicineTypeCell.swift; sourceTree = "<group>"; };
+		2A212059224A813C0014F37D /* ProductCell.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProductCell.swift; sourceTree = "<group>"; };
+		2A21205C224A814F0014F37D /* MedicineViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MedicineViewModel.swift; sourceTree = "<group>"; };
+		2A21205F224A88760014F37D /* Sources.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2A212038224A7F570014F37D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2A212032224A7F570014F37D = {
+			isa = PBXGroup;
+			children = (
+				2A21203D224A7F570014F37D /* Medicine */,
+				2A21203C224A7F570014F37D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2A21203C224A7F570014F37D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2A21203B224A7F570014F37D /* Medicine.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2A21203D224A7F570014F37D /* Medicine */ = {
+			isa = PBXGroup;
+			children = (
+				2A21205E224A88680014F37D /* Sources */,
+				2A212056224A7FE10014F37D /* ViewModel */,
+				2A212055224A7FDB0014F37D /* View */,
+				2A212052224A7FBF0014F37D /* Model */,
+				2A21203E224A7F570014F37D /* AppDelegate.swift */,
+				2A212042224A7F570014F37D /* Main.storyboard */,
+				2A212045224A7F580014F37D /* Assets.xcassets */,
+				2A212047224A7F580014F37D /* LaunchScreen.storyboard */,
+				2A21204A224A7F580014F37D /* Info.plist */,
+				2A212050224A7FAD0014F37D /* medicine.json */,
+			);
+			path = Medicine;
+			sourceTree = "<group>";
+		};
+		2A212052224A7FBF0014F37D /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				2A212053224A7FCC0014F37D /* Medicine.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		2A212055224A7FDB0014F37D /* View */ = {
+			isa = PBXGroup;
+			children = (
+				2A212057224A80440014F37D /* Cells */,
+				2A212040224A7F570014F37D /* MedicineViewController.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		2A212056224A7FE10014F37D /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				2A21205C224A814F0014F37D /* MedicineViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		2A212057224A80440014F37D /* Cells */ = {
+			isa = PBXGroup;
+			children = (
+				2A212058224A813C0014F37D /* MedicineTypeCell.swift */,
+				2A212059224A813C0014F37D /* ProductCell.swift */,
+			);
+			path = Cells;
+			sourceTree = "<group>";
+		};
+		2A21205E224A88680014F37D /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				2A21205F224A88760014F37D /* Sources.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2A21203A224A7F570014F37D /* Medicine */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2A21204D224A7F580014F37D /* Build configuration list for PBXNativeTarget "Medicine" */;
+			buildPhases = (
+				2A212037224A7F570014F37D /* Sources */,
+				2A212038224A7F570014F37D /* Frameworks */,
+				2A212039224A7F570014F37D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Medicine;
+			productName = Medicine;
+			productReference = 2A21203B224A7F570014F37D /* Medicine.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2A212033224A7F570014F37D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1010;
+				LastUpgradeCheck = 1010;
+				ORGANIZATIONNAME = irna;
+				TargetAttributes = {
+					2A21203A224A7F570014F37D = {
+						CreatedOnToolsVersion = 10.1;
+					};
+				};
+			};
+			buildConfigurationList = 2A212036224A7F570014F37D /* Build configuration list for PBXProject "Medicine" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 2A212032224A7F570014F37D;
+			productRefGroup = 2A21203C224A7F570014F37D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2A21203A224A7F570014F37D /* Medicine */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2A212039224A7F570014F37D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2A212049224A7F580014F37D /* LaunchScreen.storyboard in Resources */,
+				2A212046224A7F580014F37D /* Assets.xcassets in Resources */,
+				2A212044224A7F570014F37D /* Main.storyboard in Resources */,
+				2A212051224A7FAD0014F37D /* medicine.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2A212037224A7F570014F37D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2A212041224A7F570014F37D /* MedicineViewController.swift in Sources */,
+				2A212060224A88760014F37D /* Sources.swift in Sources */,
+				2A21205A224A813C0014F37D /* MedicineTypeCell.swift in Sources */,
+				2A21205D224A814F0014F37D /* MedicineViewModel.swift in Sources */,
+				2A21205B224A813C0014F37D /* ProductCell.swift in Sources */,
+				2A212054224A7FCC0014F37D /* Medicine.swift in Sources */,
+				2A21203F224A7F570014F37D /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		2A212042224A7F570014F37D /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				2A212043224A7F570014F37D /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		2A212047224A7F580014F37D /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				2A212048224A7F580014F37D /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		2A21204B224A7F580014F37D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		2A21204C224A7F580014F37D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		2A21204E224A7F580014F37D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 2FEMK2NY4Z;
+				INFOPLIST_FILE = Medicine/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.irna.Medicine;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 4.2;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		2A21204F224A7F580014F37D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 2FEMK2NY4Z;
+				INFOPLIST_FILE = Medicine/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.irna.Medicine;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 4.2;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2A212036224A7F570014F37D /* Build configuration list for PBXProject "Medicine" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2A21204B224A7F580014F37D /* Debug */,
+				2A21204C224A7F580014F37D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2A21204D224A7F580014F37D /* Build configuration list for PBXNativeTarget "Medicine" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2A21204E224A7F580014F37D /* Debug */,
+				2A21204F224A7F580014F37D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2A212033224A7F570014F37D /* Project object */;
+}
